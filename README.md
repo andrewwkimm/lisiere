@@ -12,4 +12,4 @@ mix setup
 mix phx.server
 ```
 
-If using a Linux distro, install `inotify-tools` for live reload.
+If using a Linux distro, install [inotify-tools](https://github.com/inotify-tools/inotify-tools/wiki) for live reload.
